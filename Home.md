@@ -132,10 +132,10 @@ restaurant had offered a smaller size of dishes. Travelers used to overorder and
 mouthful of each dish then left it over because they did not come for hunger but want to try
 different dishes at this place. The problem that came up in this circumstance is people
 sometimes are unable to predict the amount of a dish.
-
-_"I thought the smaller size would not be as big as this. A plate as big as this is equal to the
-meal for two people in my hometown. "_
-
+```diff
+"I thought the smaller size would not be as big as this. A plate as big as this is equal to the
+meal for two people in my hometown. "
+```
 Diners in the restaurant may also encounter the problem of having something in the dish that
 they are allergic to, as it was not shown on the menu about all of the ingredients, and
 travelers would not know about the dish when ordering it for the first time. When talking
