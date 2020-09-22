@@ -191,5 +191,6 @@ rest away. Another interesting thing is that many hotel restaurants would put a 
 table and tell their customers to save the food (figure 2). However, she said that she still
 prefers to try many kinds of food and left those she does not like on the table. This situation
 is quite common especially during breakfast in a hotel.
-![Order too much food for herself](https://i.imgur.com/AJajOn2.jpg)
-![ignoring the label](https://i.imgur.com/ppkOdmH.jpg)
+
+<img src="https://i.imgur.com/AJajOn2.jpg" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/ppkOdmH.jpg" alt="ignoring the label" height="200" align="bottom" />
