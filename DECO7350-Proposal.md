@@ -206,16 +206,16 @@ is quite common especially during breakfast in a hotel.
 When answering the last question, she thought for a while and gave us the answer.
 
 ```diff
-“Even I can eat foreigh dishes in my daily life, still it can taste different. You can only know it when you
+“Even I can eat foreign dishes in my daily life, still it can taste different. You can only know it when you
 travel to that city. But, yes, as you asked, I wasted much more food during a trip than usual. But I think
 that is what the tourism industry wants us to do? It might be a good thing.”
 ```
 It’s obvious that she believes that the economic benefits of consumption are greater than the
-impact of food waste in a tourism city. People tend to see matters happen around. Driven by
+impact of food waste in a tourism city. People tend to see matters happen around them. Driven by
 consumption, the increase of the economy is what they can experience in their daily life.
-What’s more, the government has ensured the continuous supply of food. Thus, most of the
+What’s more, the government has ensured a continuous supply of food. Thus, most of the
 citizens would not consider that they are one part of the food crisis, and they would not
-regard food wasting as a serious problem.
+regard food-wasting as a serious problem.
 
 * Blindly following recommendations always leads to disagreement with expectations, as people have different preferences.
 * Travelers want to taste as many meals as they can. Buying food that beyond their appetite can cause food waste.
@@ -310,13 +310,13 @@ forefront in advance.
 ## 3.3 Justification
 ### 3.3.1 Case study
 AR Gourmet Dessert is launched by a company called upcoming media which contributes to
-use new media technology to deal with the urgent and hot problems. AR Gourmet Dessert is
-a mobile application which uses AR technology to achieve 3D rendering of food. Not only
+the use new media technology to deal with the urgent and hot problems. AR Gourmet Dessert is
+a mobile application that uses AR technology to achieve 3D rendering of food. Not only
 can it show the appearance of food by scanning the menu, but it can also display a table of
 food ingredients to ensure that users can clearly understand the nutritional value of the food
 and whether it meets their food needs, thereby reducing food waste. Especially when
-traveling or having a meal outside, users can utilise the camera to point at the product or
-menu list to quickly read brand stories, ingredient lists, nutritional data and allergy warnings.
+traveling or having a meal outside, users can utilize the camera to point at the product or
+menu list to quickly read brand stories, ingredient lists, nutritional data, and allergy warnings.
 Users can also swipe to see a full 360-degree view of the menu items and then "place" them
 on their desks (media, 2018).
 
@@ -348,26 +348,26 @@ preference.
 Our team divided the entire project into four milestones. The first stage is the initial
 requirement and UX/UI design. The main task is to identify our problem space through the
 two main methods of interviews and observations. When the domain of our project is
-determined, we can proceed with low-fidelity prototype design. This phase will last for two
+determined, we can proceed with a low-fidelity prototype design. This phase will last for two
 weeks. Until the tenth week, our project will enter the second phase, namely prototype and
 concept evaluation. The purpose of this stage is to use TAM and interviews to evaluate our
 low-fidelity prototypes to ensure that our design concepts are easily accepted by the target
 masses. In the eleventh week, we will refine our project based on the evaluation results of
 the previous stage and carry out a prototype transformation. Next, we will conduct a second
 evaluation of the streamlined prototype. This time, we will use SUS and interviews to explore
-our design concept. The last stage, that is to say, in the 12th week, through the feedback
-and results of the previous stage, we need to finalise our design and prepare the final
+our design concept. In the last stage, that is to say, in the 12th week, through the feedback
+and results of the previous stage, we need to finalize our design and prepare the final
 exhibition work.
 
 | Phases| Methods and approaches| 
 | :----------: | :----------: | 
 | Initial Requirements & UX/UI Design (Week 8) | Making low fidelity prototype for evaluation| 
-| Prototype & Concept Evaluation (Week 10)  | Conducting primary evaluation using TAM and interviews; Collecting and analysing feedback fromevaluation|
-| Refinement & Product Evaluation (Week 11) | Refining the design concept and prototyping based on the refinement;Conducting secondary evaluation with SUS and interviews  | 
+| Prototype & Concept Evaluation (Week 10)  | Conducting primary evaluation using TAM and interviews; Collecting and analyzing feedback fromevaluation|
+| Refinement & Product Evaluation (Week 11) | Refining the design concept and prototyping based on the refinement; Conducting secondary evaluation with SUS and interviews  | 
 | Finalizing the prototype (Week 12) | Finalizing the proof-of-concept prototype and preparing for exhibition| 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>Table 2 Plan of work<i>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>Table 2 Plan of work<i>
 
 # 5. Team
 <div  align="center">  
@@ -380,24 +380,24 @@ exhibition work.
 </div>
 
 # Team member
-Nan Xiao is studying interaction design in her final semester. She has learnt much
+Nan Xiao is studying interaction design in her final semester. She has learned much
 knowledge of the design process, programming skills, evaluation methods, and interactions.
 Based on these learning experiences, she is good at design with graphic software and
-prototyping applications. Besides, she is a great organiser and time planner. This is because
+prototyping applications. Besides, she is a great organizer and time planner. This is because
 she usually conducts the meeting and arranges the team’s timetable. However, she is weak
 in programming because of no background in coding. Thus, she really wants to learn more
 skills in programming from teammates and courses. For this course, she expects to learn
-how to conduct a better evaluation and analyse the results and feedback from evaluations
+how to conduct a better evaluation and analyze the results and feedback from evaluations
 rather than understand the basic information of evaluations.
 
 Yifan Wu is in his final semester of Interaction Design. He has a strong background in
-drawing, and he can use AI, PS and other graphic design tools proficiently. What’s more, he
-has experience of designing apps, websites and installations. Prototyping tools like XD and
-Axure are what he touches daily. Thus, he would take on more prototyping, interface and
+drawing, and he can use AI, PS, and other graphic design tools proficiently. What’s more, he
+has experience in designing apps, websites, and installations. Prototyping tools like XD and
+Axure is what he touches daily. Thus, he would take on more prototyping, interface, and
 graphic design work. For this project, he wants to contribute more to user research. By
 conducting effective user research and finding valuable data, he wants to continue practicing
-the ability of designing user friendly interfaces and functions. He hopes to practice more
-theoretical knowledge and understanding how life can be changed through technologies.
+the ability to design user-friendly interfaces and functions. He hopes to practice more
+theoretical knowledge and understanding of how life can be changed through technologies.
 
 Zhuoran Li is an Interaction Design student in her final semester. Having participated in the
 design and building of app, web, game, and interactive installation, she is proficient in using
@@ -408,7 +408,7 @@ members might be needed. Through this project, she wants to learn more about how
 data would influence the design. By joining the analysis from raw data to insights, she wants
 to strengthen her design ability.
 
-Wei Cui is a second year student who majors in Interaction Design. After experiencing
+Wei Cui is a second-year student who majors in Interaction Design. After experiencing
 different projects in other design computing courses, she is familiar with user experience
 design and user interface design using software like Sketch and Adobe Xd. Although she
 has learned some basic programming languages like Python, it is still considered a
