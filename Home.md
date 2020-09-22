@@ -142,9 +142,11 @@ travelers would not know about the dish when ordering it for the first time. Whe
 about the methods of food prediction to reduce food waste, more than one interviewee
 mentioned the use of apps with review function. One of them said:
 
-_"I have the habit of checking reviewing apps. Every time I go to a new place, I will open the
+```diff
+"I have the habit of checking reviewing apps. Every time I go to a new place, I will open the
 app to search for restaurants with high scores and refer to the food that others have
-ordered."_
+ordered."
+```
 
 Making plans based on others' experience is a commonly used method for them. People's
 experience shows that this method can avoid ordering food with negative evaluation.
@@ -171,10 +173,11 @@ For the first question, the interviewee said that she likes to try the local sna
 before a trip, she would search for special food and even have a plan of which restaurant to
 go to.
 
-_“Of course, I didn’t succeed every time. Some recommendations are for advertising, some are
+```diff
+“Of course, I didn’t succeed every time. Some recommendations are for advertising, some are
 because they have more and more customers, the quality is not as satisfied as before. But most of the
-time is because I don’t like it, such as soybean juice, I just don't like it.”_
-
+time is because I don’t like it, such as soybean juice, I just don't like it.”
+```
 Well-developed social media has provided many choices and experiences for her to refer to.
 But it is hard to tell whether the information is true or is suitable for individuals. When she
 meets unsatisfied foods, especially cheap food, she would throw them away. And that is
