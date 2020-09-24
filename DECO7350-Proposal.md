@@ -310,7 +310,7 @@ forefront in advance.
 ## 3.3 Justification
 ### 3.3.1 Case study
 AR Gourmet Dessert is launched by a company called upcoming media which contributes to
-the use new media technology to deal with the urgent and hot problems. AR Gourmet Dessert is
+the use of new media technology to deal with urgent and hot problems. AR Gourmet Dessert is
 a mobile application that uses AR technology to achieve 3D rendering of food. Not only
 can it show the appearance of food by scanning the menu, but it can also display a table of
 food ingredients to ensure that users can clearly understand the nutritional value of the food
