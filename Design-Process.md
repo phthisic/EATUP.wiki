@@ -5,7 +5,7 @@ We use paper prototypes to test whether the user can use it to choose the cuisin
 
 The main functions are:  
 
-&emsp;&emsp;**1.Recommend**:   Users can select recommend and scan the menu to see recommendations from other people who are from the same place as the user.  
+&emsp;&emsp;**1.Recommend**:   Users can select recommend and scan the menu to see recommendations from other people who are fellow-townsmen.  
 &emsp;&emsp; Users can check if the meal is hot, how others recommended the meal, the score of the meal.  
 &emsp;&emsp;**2.Ingredient**:   Users can see what and how much the ingredients are by scanning the meal.  
 &emsp;&emsp;**3.Residual**:   Users can see the percentage of residual food after a meal.   
