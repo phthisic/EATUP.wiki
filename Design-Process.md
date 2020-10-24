@@ -43,25 +43,33 @@ Based on the user feedback from the first test(use paper and digital version), w
 Based on the result of the user test, we optimize the low-fidelity prototype.
 
 The Improvements are:  
-1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR.  
-2.
+1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR.   
+2. On the page entered through the scanned menu, the food with unique taste is marked.   
+3. The user can click the question mark to view the specific information of the unique food.   
+4. Other people's comments are displayed through keyword tags.   
+5. Other dishes liked by the reviewer will also be displayed for users' reference.   
+6. Put the percentage of residual food in the upper left corner of the page so that users can find it the first time.   
+7. The spiciness icon has become more obvious.
+8. Users can comment on the three aspects of taste, texture and general by clicking on the tags.   
+9. The user can enter the next comment item through confirm.  
+10. The user can go back to modify the last commented item throug h go back.   
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
-<img src="https://i.imgur.com/dLakRqs.png" alt="Order too much food for herself" height="200" align="bottom" />
-<img src="https://i.imgur.com/zgTCa0j.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/0zI5RFH.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/fNcqsrx.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
 <img src="https://i.imgur.com/55se47B.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/PVtqgmD.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
-<img src="https://i.imgur.com/npsZwBA.png" alt="Order too much food for herself" height="200" align="bottom" />
-<img src="https://i.imgur.com/to29a24.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/SlChP30.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/gtf3UDn.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
-<img src="https://i.imgur.com/e20VBiE.png" alt="Order too much food for herself" height="200" align="bottom" />
-<img src="https://i.imgur.com/UsBPk1k.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/25m3PhV.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/rCLyz7E.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
