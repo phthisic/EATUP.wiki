@@ -42,7 +42,7 @@ Based on the user feedback from the first test(use paper and digital version), w
 ## Third Prototype(mid-fidelity)
 Based on the result of the user test, we optimize the low-fidelity prototype.
 
-The Improvements are:
+The Improvements are:  
 1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR
 
 <div  align="center">  
