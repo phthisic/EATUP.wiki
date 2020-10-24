@@ -35,24 +35,25 @@ This digital version is mainly designed for online user test. It’s mainly desi
 </div>
 
 Based on the user feedback from the first test(use paper and digital version), we found that:    
-1.The buttons on the initial page are easy to cause accidental touches as an AR interface.   
-2.The effect of residual food only takes effect once after eating.   
-3.Users cannot get the most effective information to make decisions.
+
+&emsp;&emsp;1.The buttons on the initial page are easy to cause accidental touches as an AR interface.   
+&emsp;&emsp;2.The effect of residual food only takes effect once after eating.   
+&emsp;&emsp;3.Users cannot get the most effective information to make decisions.
 
 ## Third Prototype(mid-fidelity)
 Based on the result of the user test, we optimize the low-fidelity prototype.
 
 The Improvements are:  
-1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR.   
-2. On the page entered through the scanned menu, the food with unique taste is marked.   
-3. The user can click the question mark to view the specific information of the unique food.   
-4. Other people's comments are displayed through keyword tags.   
-5. Other dishes liked by the reviewer will also be displayed for users' reference.   
-6. Put the percentage of residual food in the upper left corner of the page so that users can find it the first time.   
-7. The spiciness icon has become more obvious.
-8. Users can comment on taste, texture, and general by clicking on the tags.   
-9. The user can enter the next comment item through confirmation.  
-10. The user can go back to modify the last commented item throug h go back.   
+&emsp;&emsp;1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR.   
+&emsp;&emsp;2. On the page entered through the scanned menu, the food with unique taste is marked.   
+&emsp;&emsp;3. The user can click the question mark to view the specific information of the unique food.   
+&emsp;&emsp;4. Other people's comments are displayed through keyword tags.   
+&emsp;&emsp;5. Other dishes liked by the reviewer will also be displayed for users' reference.   
+&emsp;&emsp;6. Put the percentage of residual food in the upper left corner of the page so that users can find it the first time.   
+&emsp;&emsp;7. The spiciness icon has become more obvious.   
+&emsp;&emsp;8. Users can comment on taste, texture, and general by clicking on the tags.   
+&emsp;&emsp;9. The user can enter the next comment item through confirmation.  
+&emsp;&emsp;10. The user can go back to modify the last commented item throug h go back.   
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
