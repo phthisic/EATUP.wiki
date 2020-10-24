@@ -26,8 +26,8 @@ The main functions are:
 ## Second Prototype
 This digital version is mainly designed for online user test. It’s mainly designed to get wider user feedback.
 <div  align="center">  
-<img src="https://i.imgur.com/sS1xisn.png" alt="Order too much food for herself" height="210" align="bottom" />
-<img src="https://i.imgur.com/iR17O7t.png" alt="Order too much food for herself" height="210" align="bottom" />
+<img src="https://i.imgur.com/sS1xisn.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/iR17O7t.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
 <img src="https://i.imgur.com/jKAvX5V.png" alt="Order too much food for herself" height="210" align="bottom" />
