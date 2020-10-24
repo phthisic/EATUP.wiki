@@ -39,7 +39,11 @@ Based on the user feedback from the first test(use paper and digital version), w
 2.The effect of residual food only takes effect once after eating.   
 3.Users cannot get the most effective information to make decisions.
 
-## Third Prototype
+## Third Prototype(mid-fidelity)
+Based on the result of the user test, we optimize the low-fidelity prototype.
+根据测试结果，我们制作了一个高保真原型。我们团结一致地创建了可以用手机扫描的AR技术界面。
+
+我们的新原型功能包括：
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
