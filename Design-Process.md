@@ -1,7 +1,7 @@
 # Conference poster
 # Prototype
 ## Initial design
-In the beginning, we use paper prototypes to test whether the user can use it to choose the cuisine which suits their taste and appetite and whether they will feel guilty because of the leftovers.
+In the beginning, we use paper prototypes which can mimic the effect of AR scanning to test whether the user can use it to choose the cuisine which suits their taste and appetite and whether they will feel guilty because of the leftovers.
 
 The main functions are:  
 
@@ -41,9 +41,10 @@ Based on the user feedback from the first test(use paper and digital version), w
 
 ## Third Prototype(mid-fidelity)
 Based on the result of the user test, we optimize the low-fidelity prototype.
-根据测试结果，我们制作了一个高保真原型。我们团结一致地创建了可以用手机扫描的AR技术界面。
 
-我们的新原型功能包括：
+The Improvements are:
+1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR
+
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
