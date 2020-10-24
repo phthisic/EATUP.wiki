@@ -1,7 +1,7 @@
 # Conference poster
 # Prototype
 ## Initial design
-We use paper prototypes to test whether the user can use it to choose the cuisine which suits their taste and appetite and whether they will feel guilty because of the leftovers.
+In the beginning, we use paper prototypes to test whether the user can use it to choose the cuisine which suits their taste and appetite and whether they will feel guilty because of the leftovers.
 
 The main functions are:  
 
@@ -23,13 +23,40 @@ The main functions are:
 <br><br>
 
 
-## Second Prototype
+## Second Prototype(low-fidelity)
 This digital version is mainly designed for online user test. It’s mainly designed to get wider user feedback.
 <div  align="center">  
 <img src="https://i.imgur.com/sS1xisn.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/iR17O7t.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 <div  align="center">  
-<img src="https://i.imgur.com/jKAvX5V.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/NFVpVyq.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/kfEkwBh.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+
+Based on the user feedback from the first test(use paper and digital version), we found that:    
+1.The buttons on the initial page are easy to cause accidental touches as an AR interface.   
+2.The effect of residual food only takes effect once after eating.   
+3.Users cannot get the most effective information to make decisions.
+
+## Third Prototype
+<div  align="center">  
+<img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+<div  align="center">  
+<img src="https://i.imgur.com/dLakRqs.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/zgTCa0j.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+<div  align="center">  
+<img src="https://i.imgur.com/55se47B.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/PVtqgmD.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+<div  align="center">  
+<img src="https://i.imgur.com/npsZwBA.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/to29a24.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+<div  align="center">  
+<img src="https://i.imgur.com/e20VBiE.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/UsBPk1k.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
