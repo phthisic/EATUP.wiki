@@ -43,8 +43,8 @@ Based on the user feedback from the first test(use paper and digital version), w
 Based on the result of the user test, we optimize the low-fidelity prototype.
 
 The Improvements are:  
-1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR
-
+1.Delete the navigation page, users can choose to enter two modes according to the content scanned by AR.  
+2.
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
 <img src="https://i.imgur.com/8D0Zt6k.png" alt="Order too much food for herself" height="200" align="bottom" />
