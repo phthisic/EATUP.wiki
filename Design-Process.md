@@ -50,8 +50,8 @@ The Improvements are:
 5. Other dishes liked by the reviewer will also be displayed for users' reference.   
 6. Put the percentage of residual food in the upper left corner of the page so that users can find it the first time.   
 7. The spiciness icon has become more obvious.
-8. Users can comment on the three aspects of taste, texture and general by clicking on the tags.   
-9. The user can enter the next comment item through confirm.  
+8. Users can comment on taste, texture, and general by clicking on the tags.   
+9. The user can enter the next comment item through confirmation.  
 10. The user can go back to modify the last commented item throug h go back.   
 <div  align="center">  
 <img src="https://i.imgur.com/s615Ec5.png" alt="Order too much food for herself" height="200" align="bottom" />
