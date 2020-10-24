@@ -106,4 +106,4 @@ The Improvements are:
 
 **Reference**   
 
-&emsp;&emsp; Wang, L.-e., Filimonau, V., & Li, Y. (2020). Exploring the patterns of food waste generation by tourists in a popular &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;destination. Journal of Cleaner Production, 279, 123890. doi:https://doi.org/10.1016/j.jclepro.2020.123890
+&emsp;&emsp; Wang, L.-e., Filimonau, V., & Li, Y. (2020). Exploring the patterns of food waste generation by tourists in a popular &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;destination. Journal of Cleaner Production, 279, 123890. doi:https://doi.org/10.1016/j.jclepro.2020.123890
