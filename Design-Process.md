@@ -105,9 +105,9 @@ The Improvements are:
 In order to find out if the main features of the prototype are effective to address the problem extracted from the previous research, we chose to use the Think Aloud method because it helps to understand users' thinking mode. We selected 4 participants who travel a lot as our participants. 3 tasks related to the core functions of the prototype are provided and The participants are encouraged to talk aloud what they are thinking when interacting with the prototype. We have also conducted a benchmark test completed by the team member who is familiar with the prototype. Users' time of completing each task is compared with the benchmark to analyze if they can understand and benefit from our concept so that they have a better understanding of food.
 
 Tasks for users to complete:
-&emsp;&emsp;1. Scan the menu and view ar display and ingredients (including special ingredients)
-&emsp;&emsp;2. You are from City A. What have two people from the same place ordered
-&emsp;&emsp;3. Scan the empty plate after eating and leave a comment on the dish
+&emsp;&emsp;1.Scan the menu and view ar display and ingredients (including special ingredients)
+&emsp;&emsp;2.You are from City A. What have two people from the same place ordered
+&emsp;&emsp;3.Scan the empty plate after eating and leave a comment on the dish
 Record the time of completing each task.
 ## Benchmark Test
 <div  align="center">  
