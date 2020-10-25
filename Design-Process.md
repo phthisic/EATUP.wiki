@@ -108,6 +108,7 @@ Tasks for users to complete:
 1. Scan the menu and view ar display and ingredients (including special ingredients)
 2. You are from City A. What have two people from the same place ordered
 3. Scan the empty plate after eating and leave a comment on the dish
+
 Record the time of completing each task.
 ## Benchmark Test
 <div  align="center">  
