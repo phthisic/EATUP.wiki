@@ -116,13 +116,12 @@ Record the time of completing each task.
 
 ## Analysis of Evaluation
 
-In general, we have got mainly positive feedback on task one from the Think Aloud method. Users are satisfied with the feature of scanning the menu and seeing directly what the dish looks like.
-
-They have the agreement that the AR menu is helpful for understanding the size and ingredients so that they can get rid of overorder and avoid mistakes before ordering. However, there was a comment saying that it was not much clear in the process of using the scan function. From the users' perspective, it's necessary to remind that it is the actual size of the dish shown after scanning the menu. As AR scanning is our main feature of the prototype, it shows the requirements of refining the details regarding AR display in order to make sure that users can gain help from our concept to reduce the likelihood of waste.
+In general, we have got mainly positive feedback on task one from the Think Aloud method. Users are satisfied with the feature of scanning the menu and seeing directly what the dish looks like. They have the agreement that the AR menu is helpful for understanding the size and ingredients so that they can get rid of overorder and avoid mistakes before ordering. However, there was a comment saying that it was not much clear in the process of using the scan function. From the users' perspective, it's necessary to remind that it is the actual size of the dish shown after scanning the menu. As AR scanning is our main feature of the prototype, it shows the requirements of refining the details regarding AR display in order to make sure that users can gain help from our concept to reduce the likelihood of waste.
 
 It can be seen from both the benchmark test and the comments from Think Aloud that 3 out of 4 users found it difficult to understand the recommendation on the order page. The average time for completing task two is much higher than the benchmark time. It seemed that the prototype showed too much representation from the mobile aspect. The location-based recommendations we currently have are not satisfying enough because people have different tastes although they come from the same area. The social pattern here is that people are more likely to trust others' choice of food based on data similarity. So we think this is the direction worth to have further exploration in the future.
 
 As for the comment page, users indicated that the proportion display of how much food had been wasted was useful to have a better understanding of food and reduce the possibility of waste next time. Nevertheless, the user also mentioned that the current display of wasted food percentage was a little bit confusing. It is expected that the picture of the dish can be shown in an outstanding position. The users can have an idea of which dish they are commenting on so that it can make a deeper impression of what they have eaten and magnify the effect of reducing waste.
+
 
 **Reference**   
 
