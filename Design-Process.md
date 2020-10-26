@@ -113,7 +113,7 @@ The Improvements are:
 &emsp;&emsp;1. Change all the interactive areas to the left, providing larger display space for 3D objects displayed by AR.   
 &emsp;&emsp;2. Enlarged the pictures of ingredients to make it easier for users to identify them.   
 &emsp;&emsp;3. The taste label is enlarged to make it easier for users to quickly capture key information.   
-&emsp;&emsp;3. The spiciness icon that was not selected by the reviewer is no longer blank and indicated by white pepper.   
+&emsp;&emsp;4. The spiciness icon that was not selected by the reviewer is no longer blank and indicated by white pepper.   
    
 <div  align="center">  
 <img src="https://i.imgur.com/KoadzcP.png" alt="Order too much food for herself" height="200" align="bottom" />
