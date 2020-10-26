@@ -105,6 +105,25 @@ The Improvements are:
 <img src="https://i.imgur.com/rCLyz7E.png" alt="Order too much food for herself" height="200" align="bottom" />
 </div>
 
+
+## Fourth Prototype(High-fidelity)
+We optimize the mid-fidelity prototype base on the reflection from the user.
+
+The Improvements are:  
+&emsp;&emsp;1. Change all the interactive areas to the left, providing larger display space for 3D objects displayed by AR.   
+&emsp;&emsp;2. Enlarged the pictures of ingredients to make it easier for users to identify them.   
+&emsp;&emsp;3. The taste label is enlarged to make it easier for users to quickly capture key information.   
+&emsp;&emsp;3. The spiciness icon that was not selected by the reviewer is no longer blank and indicated by white pepper.   
+   
+<div  align="center">  
+<img src="https://i.imgur.com/KoadzcP.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/pFnBFDV.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+<div  align="center">  
+<img src="https://i.imgur.com/nlkRlRw.png" alt="Order too much food for herself" height="200" align="bottom" />
+<img src="https://i.imgur.com/Jg3q59J.png" alt="Order too much food for herself" height="200" align="bottom" />
+</div>
+
 ## User Testing
 In order to find out if the main features of the prototype are effective to address the problem extracted from the previous research, we chose to use the Think Aloud method because it helps to understand users' thinking mode. We selected 4 participants who travel a lot as our participants. 3 tasks related to the core functions of the prototype are provided and The participants are encouraged to talk aloud what they are thinking when interacting with the prototype. We have also conducted a benchmark test completed by the team member who is familiar with the prototype. Users' time of completing each task is compared with the benchmark to analyze if they can understand and benefit from our concept so that they have a better understanding of food.
 
@@ -123,7 +142,7 @@ Record the time of completing each task.
 
 In general, we have got mainly positive feedback on task one from the Think Aloud method. Users are satisfied with the feature of scanning the menu and seeing directly what the dish looks like. They have the agreement that the AR menu is helpful for understanding the size and ingredients so that they can get rid of overorder and avoid mistakes before ordering. However, there was a comment saying that it was not much clear in the process of using the scan function. From the users' perspective, it's necessary to remind that it is the actual size of the dish shown after scanning the menu. As AR scanning is our main feature of the prototype, it shows the requirements of refining the details regarding AR display in order to make sure that users can gain help from our concept to reduce the likelihood of waste.
 
-It can be seen from both the benchmark test and the comments from Think Aloud that 3 out of 4 users found it difficult to understand the recommendation on the order page. The average time for completing task two is much higher than the benchmark time. It seemed that the prototype showed too much representation from the mobile aspect. The location-based recommendations we currently have are not satisfying enough because people have different tastes although they come from the same area. The social pattern here is that people are more likely to trust others' choice of food based on data similarity. So we think this is the direction worth to have further exploration in the future.
+It can be seen from both the benchmark test and the comments from Think-Aloud that 3 out of 4 users found it difficult to understand the recommendation on the order page. The average time for completing task two is much higher than the benchmark time. It seemed that the prototype showed too much representation from the mobile aspect. The location-based recommendations we currently have are not satisfying enough because people have different tastes although they come from the same area. The social pattern here is that people are more likely to trust others' choice of food based on data similarity. So we think this is the direction worth to have further exploration in the future.
 
 As for the comment page, users indicated that the proportion display of how much food had been wasted was useful to have a better understanding of food and reduce the possibility of waste next time. Nevertheless, the user also mentioned that the current display of wasted food percentage was a little bit confusing. It is expected that the picture of the dish can be shown in an outstanding position. The users can have an idea of which dish they are commenting on so that it can make a deeper impression of what they have eaten and magnify the effect of reducing waste.
 
