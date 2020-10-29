@@ -1,4 +1,7 @@
 ## Problem Space
+
+
+## Concept
 EATUP is an application that contributes to reduce food waste during a journey by helping users understand the meals through an AR application. Its potential users are **signal tourists**. This is because tourists often fail to predict their appetite before ordering, which can cause food waste. By using AR technology, users can identify the exact size of the meals because it is more eye-catching than pictures. It displays objects in a more three-dimensional form so that people can receive richer information, such as the ingredients, weight, flavor of the meals. In addition, EATUP can offer the rate of wasted food and comment functions to make other potential consumers familiar with this meal. Hence, users can receive comments from other users who commented on this meal and marked the same rate of wasted food as them.
 
 ## Design Process
