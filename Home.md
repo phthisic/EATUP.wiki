@@ -10,11 +10,8 @@
 # Design Process 
 [Design Process](https://github.com/phthisic/EATUP/wiki/03-Design-Process)  
 # Prototype
-[1. Prototype iteration](https://github.com/phthisic/EATUP/wiki/04-Prototype-iteration)  
-[2. Functional prototype]()  
+[1. Prototype Iteration](https://github.com/phthisic/EATUP/wiki/04-Prototype-iteration)  
+[2. Functional Prototype]()  
 # Team Member
-### Nan Xiao
-### Wei Cui
-### Yifan Wu
-### Zhuoran Li
+[Team Contribution](https://github.com/phthisic/EATUP/wiki/05-Team-Contribution)
 # Reference
