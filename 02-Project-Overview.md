@@ -1,4 +1,5 @@
 ## Problem Space
+Food waste is a problem that needs to be solved urgently on a global scale. Studies have shown that a large amount of food waste occurs during the consumption stage and is driven by individual consumer behavior (Reynolds et al., 2019). Many consumers are worried about not eating enough because they don’t understand the weight of the cuisine, so they order too much. Instead of reducing food waste itself, it is better to encourage people to monitor the amount of food. In food consumption statistics, the food waste of many tourists is very prominent. But most of them cannot see the impact of food waste because they do not directly feel the adverse consequences.
 
 
 ## Concept
