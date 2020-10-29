@@ -38,3 +38,5 @@ mrsiraphol. Raw chicken meat. Retrieved October 24, 2020, from https://www.freep
 BalMak. plate fork knife icon vector. Retrieved October 24, 2020, from https://www.shutterstock.com/zh/image-vector/plate-fork-knife-icon-vector-725322919
 
 ShannonChocolate. Smartphone Large Screen Max 6.5 Inches Mock Up Template Silhouette Blank Screen Vector Illustration Isolated On White Background. Retrieved October 24, 2020, from https://www.shutterstock.com/zh/image-vector/smartphone-large-screen-max-65-inches-1828724522
+
+balabolka. Foods doodles hand drawn sketchy vector symbols and objects. Retrieved October 24, 2020, from https://www.shutterstock.com/image-vector/foods-doodles-hand-drawn-sketchy-vector-300332639
