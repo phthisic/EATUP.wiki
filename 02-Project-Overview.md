@@ -7,6 +7,7 @@ Our process is iterative, we utilized the HCI Interaction Lifecycle Model as our
 **Establishing requirements and Design alternatives:** They are the first step of the design concept. We confirmed our design domain through literature review and conducted user research involving observations, interviews, and cultural probes. The target users are set to tourists who are not familiar with the food during a trip. We determine the main reason and the first-round idea is to generate specifically pointed to the reasons.
 
 More information about user research can be found here:
+[Design Process](https://github.com/phthisic/EATUP/wiki/03-Design-Process)
 
 **Prototype and evaluation:** According to the user research, we designed a low-fidelity prototype, a mid-fidelity prototype, and a high-fidelity prototype with whole functions and AR technology. After every prototype design, we tested our prototype through evaluation methods to understand the needs of users further.
 
