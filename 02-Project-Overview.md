@@ -37,4 +37,4 @@ The final prototype is building with Unity and Vuforia so when doing the testing
 Based on the third prototype, we found that interface influences users’ cognition quite a lot. Thus, the interface has changed a lot. 
 
 If you want to know more about our prototype iteration and user testing, please come to:
-
+[Prototype iteration](https://github.com/phthisic/EATUP/wiki/04-Prototype-iteration)
