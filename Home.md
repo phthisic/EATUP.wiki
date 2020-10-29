@@ -8,8 +8,8 @@
 # User Research
 # Prototype and User Testing
 # Team Member
-##Nan Xiao
-##Wei Cui
-##Yifan Wu
-##Zhuoran Li
+### Nan Xiao
+### Wei Cui
+### Yifan Wu
+### Zhuoran Li
 # Reference
