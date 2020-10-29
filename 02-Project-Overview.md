@@ -43,3 +43,7 @@ Based on the third prototype, we found that interface influences users’ cognit
 
 If you want to know more about our prototype iteration and user testing, please come to:
 [Prototype iteration](https://github.com/phthisic/EATUP/wiki/04-Prototype-iteration)
+
+## Reference
+
+Reynolds, C., Goucher, L., Quested, T., Bromley, S., Gillick, S., Wells, V. K., . . . Katzeff, C. (2019). Consumption-stage food waste reduction interventions–What works and how to design better interventions. Food Policy, 83, 7-27. 
