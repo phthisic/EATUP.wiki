@@ -1,12 +1,4 @@
-## Concept
-EATUP is an application that contributes to reduce food waste during a journey by helping users understand the meals through an AR application. Its potential users are signal tourists. This is because tourists often fail to predict their appetite before ordering, which can cause food waste. By using AR technology, users can identify the exact size of the meals because it is more eye-catching than pictures. It displays objects in a more three-dimensional form so that people can receive richer information, such as the ingredients, weight, flavor of the meals. In addition, EATUP can offer the rate of wasted food and comment functions to make other potential consumers familiar with this meal. Hence, users can receive comments from other users who commented on this meal and marked the same rate of wasted food as them. 
-## Development
-In this development process, we conducted two evaluation iterations.
-
-Firstly, we invited potential users who had short journeys recently to test our paper low-fidelity prototype with main functions, such as ingredient lists and rate of wasted food, through interviews which can make us understand their views for our concept directly.   
-Secondly, we designed a mid-fidelity prototype with functions of comments and information displays. After that, we conducted Think Aloud with 4 people who travel a lot to quickly understand the thinking mode of the users and it can know how users understand the interface or information in the prototype.
-
-## Summary
+## Introduction
 Food waste is an enduring topic, and it is also a wide-ranging issue. It covers many aspects, such as household waste, supermarket waste, and restaurant waste. We will identify the scope of food waste in tourism. According to research, we found that there are several reasons why food consumption happened during the journey is a considerable issue to figure out. Firstly, it can be seen that the inability to estimate the amount of food needed and the consequences of wasting food contributes greatly to consumer waste behaviour. Nearly **20%** of waste is due to the meal’s unfamiliar amount (Wang, Filimonau, & Li, 2021). Secondly, tourists want to try out as many local meals as possible but maybe they ignore the taste that may not adapt to.    Thirdly, they are unfamiliar with local meals in terms of ingredients and flavours. Fourthly, they will blindly follow recommendations from TV shows or friends. Therefore, the goal of the application is to use AR technology to assist the single tourist to reduce food consumption and achieve sustainable tourism on the basis of a satisfying travel experience.
 
 We conducted a large number of user research to understand the users’ experiences and behaviours of food consumption during journeys. including 
@@ -14,14 +6,16 @@ interviews on people who work in a restaurant in the tourist site as well as din
 Meanwhile, we conducted **observations** in a restaurant located in a tourist attraction in order to learn about diners' behaviours in a particular scene. After that, in order to further understand the insights of this domain.    
 Also, we used a **cultural probe** in the form of a photo of the wasted food and a short diary recording the feelings about the meal or why the food was left.
 
-## Process
-Our process is iterative, we utilized the HCI Interaction Lifecycle Model as our basis for the whole design concept.    
+The user research has been documented in the [proposal](https://github.com/phthisic/EATUP/wiki/01-Proposal) and if you want to see more detailed analysis, please check these links:  
+[Probe](https://docs.google.com/document/d/1TIm67H3eNcAbpJKXeI-PLivn5n-zeUrsJUL3hJlrJNY/edit?usp=sharing)  
+[Interview](https://docs.google.com/document/d/1X4SMejnvjCVj4JgWLj8e57Qk2fSBxH01EuhoRunGVGk/edit?usp=sharing)
 
-Establishing requirements and Design alternatives: They are the first step of the design concept. We confirmed our design domain through literature review and conducted user research involving observations, interviews, and cultural probes.     
+## Development
+In this development process, we conducted two evaluation iterations.
 
-Prototype and evaluation: According to user research,  we designed a low-fidelity prototype, a mid-fidelity prototype, and a high-fidelity prototype with whole functions and AR technology. After every prototype design, we tested our prototype through evaluation methods to understand the needs of users further.    
-
-Redesigning: This step is aimed to modify the prototype according to the results from each evaluation iteration. 
+Firstly, we invited potential users who had short journeys recently to test our paper low-fidelity prototype with main functions, such as ingredient lists and rate of wasted food, through interviews which can make us understand their views for our concept directly.  
+ 
+Secondly, we designed a mid-fidelity prototype with functions of comments and information displays. After that, we conducted Think Aloud with 4 people who travel a lot to quickly understand the thinking mode of the users and it can know how users understand the interface or information in the prototype.
 
 ## User Testing
 In order to find out if the main features of the prototype are effective to address the problem extracted from the previous research, we chose to use the Think Aloud method because it helps to understand users' thinking mode. We selected 4 participants who travel a lot as our participants. 3 tasks related to the core functions of the prototype are provided and The participants are encouraged to talk aloud what they are thinking when interacting with the prototype. We have also conducted a benchmark test completed by the team member who is familiar with the prototype. Users' time of completing each task is compared with the benchmark to analyze if they can understand and benefit from our concept so that they have a better understanding of food.
@@ -32,13 +26,12 @@ Tasks for users to complete:
 3. Scan the empty plate after eating and leave a comment on the dish
 
 Record the time of completing each task.
-## Benchmark Test
+##### Benchmark Test
 <div  align="center">  
 <img src="https://i.imgur.com/tp4xD38.jpg" alt="Benchmark test" height="200" align="bottom" />
 </div>
 
 ## Analysis of Evaluation
-
 In general, we have got mainly positive feedback on task one from the Think Aloud method. Users are satisfied with the feature of scanning the menu and seeing directly what the dish looks like. They have the agreement that the AR menu is helpful for understanding the size and ingredients so that they can get rid of overorder and avoid mistakes before ordering. However, there was a comment saying that it was not much clear in the process of using the scan function. From the users' perspective, it's necessary to remind that it is the actual size of the dish shown after scanning the menu. As AR scanning is our main feature of the prototype, it shows the requirements of refining the details regarding AR display in order to make sure that users can gain help from our concept to reduce the likelihood of waste.
 
 It can be seen from both the benchmark test and the comments from Think-Aloud that 3 out of 4 users found it difficult to understand the recommendation on the order page. The average time for completing task two is much higher than the benchmark time. It seemed that the prototype showed too much representation from the mobile aspect. The location-based recommendations we currently have are not satisfying enough because people have different tastes although they come from the same area. The social pattern here is that people are more likely to trust others' choice of food based on data similarity. So we think this is the direction worth to have further exploration in the future.
